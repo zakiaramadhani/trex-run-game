@@ -251,4 +251,5 @@ function putar(t){
   requestAnimationFrame(putar);
 }
 reset();
+status = 'main';
 requestAnimationFrame(putar);
