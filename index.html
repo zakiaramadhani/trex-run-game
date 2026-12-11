@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>T-Rex Run: Petualangan Purba</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>🦖 T-Rex Run: Petualangan Purba</h1>
+
+<div class="hud">
+  <div class="chip"><small>Jarak</small><b id="jarak">0 m</b></div>
+  <div class="chip"><small>🍖 Daging</small><b id="daging">0</b></div>
+  <div class="chip"><small>Skor</small><b id="skor">0</b></div>
+  <div class="chip"><small>🏆 Terbaik</small><b id="rekor">0</b></div>
+</div>
+
+<div class="wrap">
+  <canvas id="game"></canvas>
+  <div class="layar" id="mulai">
+    <h2>Siap Berburu?</h2>
+    <p>Spasi / ↑ / ketuk layar untuk lompat (bisa lompat 2x)</p>
+    <button id="btnMulai">Mulai</button>
+  </div>
+  <div class="layar" id="over" hidden>
+    <h2>Game Over</h2>
+    <p id="hasil"></p>
+    <button id="btnUlang">Main Lagi</button>
+  </div>
+</div>
+
+<footer>Created by Septian Eko Prasetyo, S.Pd., M.Eng. | Modified by Zakia Ramadhani Putri- 2605090099</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

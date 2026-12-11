@@ -1,0 +1,19 @@
+*{box-sizing:border-box;margin:0;padding:0}
+body{min-height:100vh;background:linear-gradient(#1d1230,#3b1f2b);color:#fff3d6;
+     font-family:"Trebuchet MS",system-ui,sans-serif;display:flex;flex-direction:column;
+     align-items:center;justify-content:center;gap:12px;padding:16px;text-align:center}
+h1{font-size:clamp(22px,5vw,36px);color:#ffb443;text-shadow:0 3px 0 #7a2e12}
+.hud{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;width:100%;max-width:900px}
+.chip{background:#5a3524;border:2px solid #c98a4b;border-radius:12px;padding:6px 14px;min-width:100px}
+.chip small{display:block;font-size:11px;color:#f0c68f;text-transform:uppercase}
+.chip b{font-size:20px;font-variant-numeric:tabular-nums}
+.wrap{position:relative;width:100%;max-width:900px}
+canvas{display:block;width:100%;border:4px solid #c98a4b;border-radius:14px;touch-action:none;cursor:pointer}
+.layar{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;
+       gap:8px;background:rgba(25,10,20,.65);border-radius:14px;padding:12px}
+.layar[hidden]{display:none}
+.layar h2{font-size:clamp(22px,5vw,34px);color:#ffb443}
+button{font-family:inherit;font-size:17px;font-weight:bold;background:#ff7a2f;color:#fff;border:0;border-radius:999px;
+       padding:10px 30px;box-shadow:0 4px 0 #a33d0d;cursor:pointer}
+p{font-size:14px}
+footer{font-size:12px;opacity:.75}
